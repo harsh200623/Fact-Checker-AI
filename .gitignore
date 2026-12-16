@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+
+# Next.js build output
+.next
+next-env.d.ts
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Environment variables
+.env*
+.env.local
+.env.*.local
+
+# Logs
+dev.log
+server.log
+
+# IDE
+.vscode/
+.idea
